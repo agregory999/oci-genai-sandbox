@@ -1,0 +1,18 @@
+# Local configuration and credentials
+settings.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated artifacts and Python environments
+results/
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# macOS
+.DS_Store

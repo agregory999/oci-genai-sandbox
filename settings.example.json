@@ -1,0 +1,9 @@
+{
+  "profile": "DEFAULT",
+  "auth": "api_key",
+  "region": "us-ashburn-1",
+  "warm_project_id": "YOUR_WARM_PROJECT_OCID",
+  "cold_project_id": "",
+  "warm_pool": "warm-pool-1",
+  "model": ""
+}

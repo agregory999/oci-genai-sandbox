@@ -1,0 +1,17 @@
+period,region,product,revenue
+previous,East,Analytics,10000
+previous,East,Automation,5000
+current,East,Analytics,14000
+current,East,Automation,7000
+previous,West,Analytics,12000
+previous,West,Automation,8000
+current,West,Analytics,13000
+current,West,Automation,9000
+previous,Central,Analytics,8000
+previous,Central,Automation,4000
+current,Central,Analytics,7800
+current,Central,Automation,4200
+previous,South,Analytics,6000
+previous,South,Automation,4000
+current,South,Analytics,11000
+current,South,Automation,7000
